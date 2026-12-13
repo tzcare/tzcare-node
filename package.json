@@ -4,11 +4,11 @@
   "description": "IoT node that collects the user alerts",
   "main": "app.js",
   "scripts": {
-    "test": ""
+    "test": "node --check app.js"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/TedNIVAN/tzcare-node.git"
+    "url": "git+https://github.com/tzcare/tzcare-node.git"
   },
   "keywords": [
     "tzcare",
@@ -18,9 +18,9 @@
   "author": "Ted NIVAN",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/TedNIVAN/tzcare-node/issues"
+    "url": "https://github.com/tzcare/tzcare-node/issues"
   },
-  "homepage": "https://github.com/TedNIVAN/tzcare-node#readme",
+  "homepage": "https://github.com/tzcare/tzcare-node#readme",
   "dependencies": {
     "aes-js": "^3.1.2",
     "conseiljs": "^0.3.7",
